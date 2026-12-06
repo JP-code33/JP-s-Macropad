@@ -1,9 +1,11 @@
 {
     "manufacturer": "Jhenil Patel",
-    "keyboard_name": "jp_cadpad",
+    "keyboard_name": "JP CADPad",
     "maintainer": "JP-code33",
     "bootloader": "rp2040",
+    "processor": "RP2040",
     "diode_direction": "COL2ROW",
+
     "features": {
         "bootmagic": true,
         "extrakey": true,
@@ -12,44 +14,34 @@
         "encoder": true,
         "oled": true
     },
+
     "matrix_pins": {
-        "cols": ["GP0", "GP1", "GP2"],
-        "rows": ["GP3", "GP9"]
+        "cols": ["GP26", "GP27", "GP28"],
+        "rows": ["GP29", "GP4"]
     },
 
     "encoder": {
         "rotary": [
             {
-                "pin_a": "GP6",
-                "pin_b": "GP7",
+                "pin_a": "GP0",
+                "pin_b": "GP1",
                 "resolution": 4
             }
         ]
     },
 
-    "i2c": {
-        "sda": "GP4",
-        "scl": "GP5"
-    },
-
-    "oled": {
-        "driver": "ssd1306"
-    },
-
-    "processor": "RP2040",
-    "url": "https://github.com/JP-code33/JP-s-Macropad",
     "usb": {
-        "device_version": "1.0.0",
-        "pid": "0x0000",
-        "vid": "0xFEED"
+        "vid": "0xFEED",
+        "pid": "0x0001",
+        "device_version": "1.0.0"
     },
+
     "layouts": {
         "LAYOUT": {
             "layout": [
                 {"matrix": [0, 0], "x": 0, "y": 0},
                 {"matrix": [0, 1], "x": 1, "y": 0},
                 {"matrix": [0, 2], "x": 2, "y": 0},
-                
                 {"matrix": [1, 0], "x": 0, "y": 1},
                 {"matrix": [1, 1], "x": 1, "y": 1},
                 {"matrix": [1, 2], "x": 2, "y": 1}
