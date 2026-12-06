@@ -29,14 +29,13 @@ bool encoder_update_user(uint8_t index, bool clockwise) {
 }
 #endif
 
-#ifdef OLED_ENABLE
 oled_rotation_t oled_init_user(oled_rotation_t rotation) {
     return rotation;
 }
 
 bool oled_task_user(void) {
-    oled_write_P("\n", false);
-    oled_write_P(PSTR("         JP\n"), false);
+    oled_write_P(PSTR("JP\n"), false);
     return false;
 }
+
 #endif
