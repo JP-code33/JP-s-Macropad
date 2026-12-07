@@ -36,6 +36,12 @@ I don't have the necessary parts yet but I waiting for them. I will be soldering
 
 I was wanted to buy a steamdeck which as I found those fascinating because you can program them and you could use it as whatever key you want but didn't really get a chance to buy and saw an opportunity to make my own so I decided to make one for CAD shortcuts!
 
+# Build
+
+For the build I received all the components and tool them all and soldered it on the PCB. I also made a 3D printed case for it. Here are some images. 
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/f92d5381-85fa-4b22-8200-638e4b063601" />
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/5a3f2894-c66b-491c-94b1-0ae0286c325d" />
+
 # Bill Of Materials (BOM)
 
 6x Cherry MX Switches
